@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Macquarie Oil Analysis - Narrative Report</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Kanit', sans-serif; background-color: #f8fafc; color: #1e293b; }
+        .color-blue { color: #0064FF; }
+        .bg-blue { background-color: #0064FF; }
+        .color-red { color: #EF3C67; }
+        .bg-red { background-color: #EF3C67; }
+        .card-narrative { background: white; border-radius: 12px; padding: 32px; margin-bottom: 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+        .accent-line { border-left: 4px solid #0064FF; padding-left: 16px; }
+        table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; }
+        th { background-color: #f1f5f9; text-align: left; padding: 12px; font-weight: 600; font-size: 0.9rem; }
+        td { padding: 12px; border-bottom: 1px solid #e2e8f0; font-size: 0.95rem; }
+        .highlight-box { background-color: #fef2f2; border: 1px solid #fee2e2; border-radius: 8px; padding: 20px; }
+        
+        /* เพิ่ม Style สำหรับปุ่มที่ขาดไป */
+        .btn-download {
+            background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+            display: inline-flex;
+            align-items: center;
+            transition: all 0.2s;
+        }
+        .btn-download:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            background: #0f172a;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-12 max-w-5xl mx-auto">
+
+    <header class="mb-12 border-b pb-8 flex flex-col md:flex-row justify-between items-start md:items-end gap-6">
+        <div>
+            <h1 class="text-4xl font-bold color-blue mb-4 leading-tight">Crude's Irrational Indifference: <br><span class="text-slate-700">ตลาดน้ำมันยังไม่สะท้อนความเสี่ยงที่กำลังก่อตัว</span></h1>
+            <div class="flex items-center text-slate-500 gap-4">
+                <span class="font-semibold">Special Analysis: Macquarie Report</span>
+                <span>|</span>
+                <span>Update: March 09 2026</span>
+            </div>
+        </div>
+
+        <div class="flex-shrink-0">
+            <a href="https://bblasset.sharepoint.com/:b:/s/EconUpdate_Research/IQDy4IRUnLMTQ4DH693wpJlIAUzXQF2lBXgovlhvp2176PM?e=KsHIlJ" 
+               target="_blank" 
+               class="btn-download text-white px-6 py-3 rounded-xl font-bold shadow-lg">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                </svg>
+                View Full Report (PDF)
+            </a>
+        </div>
+    </header>
+
+    <section class="card-narrative">
+        <h2 class="text-2xl font-bold mb-4 color-blue">ภาพรวมตลาด: ตลาดยังประเมินความเสี่ยงต่ำเกินไป</h2>
+        <p class="mb-4 leading-relaxed">
+            รายงานของ Macquarie ระบุว่าตลาดน้ำมันดิบในปัจจุบันยังคง <strong>ประเมินความเสี่ยงด้านอุปทานต่ำเกินไป (Too Sanguine)</strong> แม้ว่าราคาน้ำมัน Brent จะปรับตัวขึ้นแล้วประมาณ 37% ตั้งแต่เดือนกุมภาพันธ์ แต่ตลาดยังไม่ได้สะท้อนความเสี่ยงจากการหยุดชะงักของการขนส่งผ่าน <strong>Strait of Hormuz</strong> อย่างเต็มที่ ซึ่งเป็นเส้นทางลำเลียงน้ำมันที่สำคัญที่สุดแห่งหนึ่งของโลก
+        </p>
+        <div class="highlight-box mb-4">
+            <p class="color-red font-bold text-lg italic">
+                "หากเส้นทางดังกล่าวถูกปิดหรือถูกรบกวนต่อเนื่องเพียงไม่กี่สัปดาห์ อาจผลักดันราคาน้ำมันขึ้นไปถึง 150 ดอลลาร์ต่อบาร์เรลได้ในช่วงเวลาสั้น ๆ"
+            </p>
+        </div>
+    </section>
+
+    <section class="card-narrative">
+        <h2 class="text-2xl font-bold mb-4">กลไกการขาดแคลน: “Slowly, then suddenly”</h2>
+        <p class="mb-6 leading-relaxed">
+            Macquarie อธิบายว่าการขาดแคลนน้ำมันดิบจะไม่เกิดแบบทันทีทันใด แต่จะมาในรูปแบบ <strong>“ค่อย ๆ สะสม แล้วเร่งตัวอย่างรวดเร็ว”</strong> แม้ในช่วงแรกการขนส่งยังดำเนินต่อไปได้บางส่วน แต่เริ่มมีสัญญาณการหยุดผลิต (Shut-ins) ในอิรัก คูเวต และกาตาร์ หากสถานการณ์ยืดเยื้อเกิน 20 วัน ซาอุดีอาระเบียอาจเป็นโดมิโนตัวสุดท้ายที่ต้องลดการผลิต นำไปสู่ภาวะขาดแคลนรุนแรง
+        </p>
+        
+        <h3 class="text-xl font-bold mb-4 accent-line">ความเสี่ยงด้านภูมิรัฐศาสตร์: ความขัดแย้งอาจยืดเยื้อ</h3>
+        <p class="mb-4 text-slate-600">
+            ทีมวิเคราะห์ชี้ว่ารัฐบาลอิหร่านยังคงมีความเสถียรภาพสูง และมีขีดความสามารถด้านอาวุธอย่าง <strong>โดรนโจมตีแบบ One-way</strong> ที่ผลิตได้จำนวนมาก ข่าวกรองสหรัฐฯ ประเมินว่าแท่นยิงขีปนาวุธ 40% ยังใช้งานได้ ซึ่งหมายความว่าความตึงเครียดนี้อาจลากยาวเป็นเดือน
+        </p>
+    </section>
+
+    <section class="card-narrative border-t-4 border-orange-400">
+        <h2 class="text-2xl font-bold mb-4">มาตรการบรรเทาผลกระทบ: มีแต่ไม่ทันเวลา</h2>
+        <p class="mb-4">แม้จะมีเครื่องมือช่วยบรรเทาปัญหา แต่ Macquarie เน้นย้ำเรื่อง <strong>Timing Mismatch</strong> หรือความไม่สอดคล้องด้านเวลา ดังนี้:</p>
+        <ul class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <li class="p-3 bg-slate-50 rounded-lg">• การส่งน้ำมันผ่านท่อส่ง East-West Pipeline (ซาอุฯ)</li>
+            <li class="p-3 bg-slate-50 rounded-lg">• การระบายน้ำมันสำรอง (SPR) จากสหรัฐฯ/จีน</li>
+            <li class="p-3 bg-slate-50 rounded-lg">• การลดกำลังการกลั่นน้ำมัน</li>
+            <li class="p-3 bg-slate-50 rounded-lg">• การลดความต้องการใช้พลังงาน (Demand Destruction)</li>
+        </ul>
+        <p class="mt-4 text-sm bg-orange-50 p-3 text-orange-800 rounded">
+            <strong>Note:</strong> มาตรการเหล่านี้ต้องใช้เวลาหลายสัปดาห์จึงจะมีผล ขณะที่ความตึงตัวของตลาดอาจเกิดขึ้นภายในไม่กี่วันหลังอุปทานหยุดชะงัก
+        </p>
+    </section>
+
+    <section class="card-narrative">
+        <h2 class="text-2xl font-bold mb-4">ความเปราะบางของตลาดพลังงานเอเชีย</h2>
+        <p class="mb-4 italic">ภูมิภาคเอเชียได้รับผลกระทบสูงสุดเนื่องจากนำเข้าน้ำมันจากตะวันออกกลางถึง 60% โดยระดับความเปราะบางขึ้นอยู่กับ "ปริมาณสำรอง" ของแต่ละประเทศ:</p>
+        
+        <div class="overflow-x-auto">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ประเทศ</th>
+                        <th>พึ่งพาตะวันออกกลาง</th>
+                        <th>ปริมาณสำรองน้ำมัน</th>
+                        <th>สถานะความเสี่ยง</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="font-bold">ญี่ปุ่น</td>
+                        <td>> 90%</td>
+                        <td class="color-blue font-bold">250 วัน+</td>
+                        <td>ต่ำ (สำรองมหาศาล)</td>
+                    </tr>
+                    <tr>
+                        <td class="font-bold">เกาหลีใต้</td>
+                        <td>70%</td>
+                        <td class="color-blue font-bold">200 วัน+</td>
+                        <td>ต่ำ</td>
+                    </tr>
+                    <tr>
+                        <td class="font-bold">ไทย</td>
+                        <td>58%</td>
+                        <td class="text-orange-600 font-bold">30 - 60 วัน</td>
+                        <td>ปานกลาง (เริ่มจำกัดการส่งออก)</td>
+                    </tr>
+                    <tr>
+                        <td class="font-bold text-red-600">อินเดีย</td>
+                        <td>48%</td>
+                        <td class="text-red-600 font-bold">45 วัน</td>
+                        <td>สูง (เปราะบางต่อราคาและอุปทาน)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="mt-4 text-sm text-slate-500">
+            * ไทยและอินโดนีเซียเริ่มปรับตัว โดยไทยเริ่มจำกัดการส่งออกผลิตภัณฑ์น้ำมัน ส่วนอินโดฯ มีแผนนำเข้าจากสหรัฐฯ มาทดแทน
+        </p>
+    </section>
+
+    <section class="card-narrative border-l-8 border-purple-500">
+        <h2 class="text-2xl font-bold mb-4 text-purple-700">ตลาดผลิตภัณฑ์น้ำมัน: สัญญาณตึงตัวที่นำหน้า</h2>
+        <p class="mb-6 leading-relaxed">
+            จุดที่น่ากังวลที่สุดคือ <strong>Refined Products</strong> มักได้รับผลกระทบก่อนน้ำมันดิบ โดยเฉพาะในสิงคโปร์ที่ Crack Spread พุ่งสูงขึ้น 3-7 เท่าเมื่อเทียบกับต้นปี สะท้อนว่าความเสี่ยงด้านอุปทานเริ่มส่งผ่านเข้าสู่ภาคเศรษฐกิจจริง (Real Sector) แล้ว
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="border p-4 rounded-xl text-center">
+                <span class="text-slate-500 text-sm block mb-1">Gasoil Crack Spread</span>
+                <span class="text-3xl font-bold">$58</span> <span class="text-slate-400">/ bbl</span>
+            </div>
+            <div class="border p-4 rounded-xl text-center">
+                <span class="text-slate-500 text-sm block mb-1">Jet Fuel Crack Spread</span>
+                <span class="text-3xl font-bold color-red">$145</span> <span class="text-slate-400">/ bbl</span>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-white p-8 rounded-2xl shadow-xl">
+        <h2 class="text-2xl font-bold mb-4">✅ บทสรุปเชิงกลยุทธ์</h2>
+        <p class="leading-relaxed opacity-90">
+            รายงานของ Macquarie สรุปว่าโลกกำลังเปลี่ยนจากภาวะตึงตัวระดับปานกลางไปสู่ <strong>"ภาวะขาดแคลนฉับพลัน"</strong> หากการปิด Strait of Hormuz ยืดเยื้อ ความเสี่ยงนี้จะไม่ได้กระทบแค่ราคาน้ำมันที่ปั๊ม แต่จะสะเทือนถึงห่วงโซ่อุปทานปิโตรเคมีและการบินทั่วโลกในวงกว้าง
+        </p>
+        <div class="mt-8 pt-6 border-t border-slate-700 text-xs flex justify-between items-center">
+            <span>Data Source: Macquarie - Crude's Irrational Indifference</span>
+            <span class="bg-blue px-3 py-1 rounded text-white font-bold uppercase tracking-widest">Economic Intelligence</span>
+        </div>
+    </footer>
+
+</body>
+</html>
